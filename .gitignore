@@ -1,0 +1,14 @@
+# Packaged builds / signing keys
+*.zip
+*.crx
+*.pem
+
+# Dependencies and build output (if you add a bundler later)
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

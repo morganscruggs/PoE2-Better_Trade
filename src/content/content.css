@@ -1,0 +1,8 @@
+/*
+ * Styles injected into the trade site.
+ * Scope every rule under .pbt-enabled so the popup toggle can switch them off.
+ */
+
+.pbt-enabled {
+  /* example: .pbt-enabled .resultset .row { ... } */
+}
